@@ -4,7 +4,7 @@
 Emory University · Georgia Institute of Technology<br>
 [NeurIPS 2026 Workshop on GenAI for Health](https://genai4health.github.io/) · Position Paper Track
 
-[Project page](https://amritpal-001.github.io/seeing_is_not_knowing_page/) · [NeurIPS](https://neurips.cc/virtual/2026/177685) · [OpenReview](https://openreview.net/forum?id=BcCGzwGK9R) · [Workshop paper (PDF)](https://openreview.net/pdf?id=BcCGzwGK9R) · [Poster (PDF)](https://amritpal-001.github.io/seeing_is_not_knowing_page/static/neurips-2026-poster.pdf) · [Video](#video) · [Code](#code) · [Citation](#citation)
+[![Project page](Figures/links/project.svg)](https://amritpal-001.github.io/seeing_is_not_knowing_page/) [![NeurIPS](Figures/links/neurips.svg)](https://neurips.cc/virtual/2026/177685) [![OpenReview](Figures/links/openreview.svg)](https://openreview.net/forum?id=BcCGzwGK9R) [![Workshop paper (PDF)](Figures/links/paper.svg)](https://openreview.net/pdf?id=BcCGzwGK9R) [![Poster PDF](Figures/links/poster.svg)](https://amritpal-001.github.io/seeing_is_not_knowing_page/static/neurips-2026-poster.pdf) [![Video](Figures/links/video.svg)](#video) [![Code](Figures/links/code.svg)](#code) [![Citation](Figures/links/citation.svg)](#citation)
 
 ## Overview
 
